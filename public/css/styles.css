@@ -1,0 +1,205 @@
+
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background: #fdfdfd;
+}
+header {
+  background: #2d2d2d;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+nav a {
+  color: #fff;
+  margin: 0 1rem;
+  text-decoration: none;
+}
+form {
+  display: flex;
+  justify-content: center;
+  margin: 2rem;
+}
+input[type="text"] {
+  padding: 0.5rem;
+  width: 60%;
+  max-width: 400px;
+}
+button {
+  padding: 0.5rem 1rem;
+  margin-left: 0.5rem;
+  cursor: pointer;
+}
+.recipe-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem;
+  max-width: 300px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.recipe-card img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+#results, #favorites {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.loader {
+  width: 48px;
+  height: 48px;
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #333;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 2rem auto;
+}
+
+
+
+
+.fun-country {
+  padding: 2rem;
+  background-color: #f9f9f9;
+  text-align: center;
+  border-radius: 1rem;
+  margin: 2rem auto;
+  max-width: 500px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.fun-country img {
+  margin-bottom: 1rem;
+}
+
+#discover-country {
+  margin-top: 1rem;
+  padding: 0.5rem 1.2rem;
+  font-size: 1rem;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+#discover-country:hover {
+  background-color: #005fa3;
+}
+
+
+
+/*-- Fun Country Section Styles --*/
+
+
+body {
+      font-family: sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 2rem;
+      text-align: center;
+    }
+    .game-section {
+      background: white;
+      padding: 2rem;
+      border-radius: 1rem;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    }
+    .flag {
+      width: 80%;
+      max-height: 200px;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+    }
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .options button {
+      padding: 0.7rem;
+      border: none;
+      border-radius: 0.5rem;
+      cursor: pointer;
+      background-color: #eee;
+      transition: background 0.3s;
+    }
+    .options button:hover {
+      background-color: #ccc;
+    }
+    .feedback {
+      margin-top: 1rem;
+      font-weight: bold;
+    }
+    #nextBtn {
+      display: none;
+      margin-top: 1rem;
+      padding: 0.7rem 1.5rem;
+      font-size: 1rem;
+      border: none;
+      background: #007bff;
+      color: white;
+      border-radius: 0.5rem;
+      cursor: pointer;
+    }
+
+
+
+
+    .fun-zone-section {
+  background: #fff3cd;
+  border: 2px dashed #f0ad4e;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 12px;
+  margin: 2rem auto;
+  max-width: 600px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.fun-zone-section h2 {
+  font-size: 2rem;
+  color: #d9534f;
+}
+
+.fun-zone-button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #5bc0de;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.fun-zone-button:hover {
+  background-color: #31b0d5;
+}
+
+
+
+
+
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+@media (max-width: 600px) {
+  form {
+    flex-direction: column;
+    align-items: center;
+  }
+  input[type="text"] {
+    width: 90%;
+  }
+  button {
+    margin: 1rem 0 0 0;
+  }
+}
