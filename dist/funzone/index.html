@@ -1,0 +1,48 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fun Zone</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="module" crossorigin src="/assets/funzone-DvFkIt2D.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+</head>
+<body>
+  <header>
+    <h1>you want more</h1>
+    <nav><a href="../index.html">home</a></nav>
+  </header>
+  <main>
+
+<section id="fun-zone">
+  <h2>🌍 Play & Learn: World Explorer!</h2>
+  <div class="game-card" id="flag-guess">
+    <h3>🎌 Flag Guessing Game</h3>
+    <img id="flag-img" src="" alt="Country Flag" width="150">
+    <input type="text" id="flag-guess-input" placeholder="Guess the country" />
+    <button onclick="checkFlagGuess()">Submit</button>
+    <p id="flag-feedback"></p>
+  </div>
+
+  <div class="game-card" id="geography-trivia">
+    <h3>🧠 Geography-Trivia</h3>
+    <p id="trivia-question">Loading...</p>
+    <button onclick="loadTrivia()">Next Question</button>
+  </div>
+
+  <div class="game-card" id="time-traveler">
+    <h3>🕰️ Time Traveler</h3>
+    <select id="country-time-select"></select>
+    <p id="local-time">Select a country to see the current time</p>
+    <button onclick="getTimeForCountry()">Check Time</button>
+  </div>
+</section>
+    </main>
+    
+</body>
+</html>
+<!-- 
+ -->
